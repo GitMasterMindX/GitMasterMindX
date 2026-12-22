@@ -1,34 +1,57 @@
 # Software Engineering | Applied AI | Python
 
-**Industrial Automation · Machine Learning · RAG Systems**
+**Industrial AI · Python Backend Development · Safety-first Systems**
 
-Software and automation engineer with approximately 10 years of industrial experience, developing independent Python and Applied AI research projects.
+Software and automation engineer with approximately 10 years of industrial engineering experience, developing Python applications, AI systems and reproducible software engineering projects.
 
-Focused on reliable software, automated testing, reproducible experiments, and evidence-driven engineering.
+My work combines industrial domain expertise with practical software development, automated testing, evidence-based validation and secure engineering practices.
 
-## Featured AI & Python Projects
+## Featured Projects
 
-### Industrial Predictive Intelligence (IPI)
-**Python · Synthetic Data · Simulation · Industrial ML Research**
+### 1. Industrial AI RAG Assistant — Flagship Project
 
-[Explore IPI Portfolio](https://github.com/GitMasterMindX/Industrial_Predictive_Intelligence_Portfolio)
+**Python · RAG · Hybrid Retrieval · AI Safety · Desktop GUI**
 
-Physics-inspired industrial motor simulation and synthetic fault diagnostics research.
+Safety-first industrial AI research prototype featuring evidence-grounded retrieval, claim verification experiments, controlled answer release and an interactive desktop testing workbench.
+
+- 500 historical routing test cases, including 137/137 correctly detected safety-verification requirements.
+- 99.8% binary safety-routing accuracy on the historical development benchmark.
+- GUI-based live retrieval, evidence inspection and human-in-the-loop evaluation.
+- Regression testing, SHA-256 integrity verification and fail-closed engineering.
+
+[Explore RAG Portfolio](https://github.com/GitMasterMindX/Industrial_AI_RAG_Portfolio) · [GUI screenshots](https://github.com/GitMasterMindX/Industrial_AI_RAG_Portfolio#desktop-application--gui-screenshots)
+
+### 2. Industrial Asset Management API
+
+**Python · FastAPI · SQL · SQLite · REST API · GitHub Actions**
+
+Industrial asset management backend demonstrating relational data persistence, API development, automated integration testing and continuous integration.
+
+- 10 documented REST API operations.
+- 100/100 regression tests passed locally and in GitHub Actions.
+- Relational database integrity, validation and reproducible engineering baselines.
+
+[Explore API Portfolio](https://github.com/GitMasterMindX/Industrial_Asset_Management_API_Portfolio)
+
+### 3. Industrial Predictive Intelligence (IPI)
+
+**Python · Machine Learning Research · Simulation · Synthetic Data**
+
+Physics-inspired industrial motor simulation and synthetic fault diagnostics research. Development currently paused.
 
 - 150,000 synthetic observations across 250 simulation runs.
 - Five operating and fault classes.
 - Group-aware data partitioning and reproducible verification.
 
-### Industrial AI RAG Assistant
-**Python · RAG · Information Retrieval · AI Verification**
+[Explore IPI Portfolio](https://github.com/GitMasterMindX/Industrial_Predictive_Intelligence_Portfolio)
 
-[Explore RAG Portfolio](https://github.com/GitMasterMindX/Industrial_AI_RAG_Portfolio)
+### Additional Project — Network Security Traffic Analyzer
 
-Safety-first research into evidence-grounded industrial AI systems.
+**Python · Cybersecurity · Network Logs · JSON Reporting**
 
-- Hybrid retrieval and evidence assessment.
-- Claim-level verification and fail-closed answer release.
-- Documented regression testing and experimental validation.
+Rule-based network-log analysis with synthetic test scenarios, traceable findings and a runnable public Google Colab demonstration.
+
+[Explore Security Project](https://github.com/GitMasterMindX/Network_Security_Traffic_Analyzer)
 
 ## Technical Expertise
 
@@ -48,4 +71,4 @@ IBM Data Science Professional Certificate · Google Cybersecurity Professional C
 
 **Engineering philosophy:** Evidence first. Reliability before complexity.
 
-*Both projects are research prototypes. Public repositories contain selected showcase materials; proprietary implementations remain private.*
+*Projects are research or engineering portfolio prototypes, not production-certified systems. Public repositories contain selected showcase materials; proprietary implementations remain private. The network analyzer includes a runnable public demo.*
